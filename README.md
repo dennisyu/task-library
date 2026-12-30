@@ -1,5 +1,7 @@
 # BlitzMetrics Task Library
 
+![Dennis Yu teaching on the Affiliate World Dubai main stage](https://raw.githubusercontent.com/dennisyu/local-service-spotlight-skills/main/docs/agent-setup/img/dennis-yu-affiliate-world-dubai.jpg)
+
 Hub-and-spoke skill library. This repo is the **hub**: the registry, the dashboard, and the default home for skill files. Skills can also live in their owner's own repo (the **spokes**) — the build pulls them in at build time.
 
 ## Layout
